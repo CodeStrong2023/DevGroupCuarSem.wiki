@@ -9,3 +9,9 @@
 * Javascript: NO HUBO CLASES (DIA U.T.N)
 * Java: Aplicación Sistema Estudiantes Parte 3
 * Node: Hola Mundo desde Node y algo más...
+
+## Semana 3 (26/08/2024 - 30/08/2024)
+* Python: Sistemas numéricos en python 
+* Javascript: E-commerce básico parte 2
+* Java: Aplicación Sistema Estudiantes con sprinboot
+* Node: pruebas de ejecución 
