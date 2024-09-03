@@ -16,6 +16,6 @@
 * Java: Aplicación Sistema Estudiantes con sprinboot
 * Node: pruebas de ejecución 
 
-## Semana 4 (02 09 2024 - 06 09 2024)
+## Semana 4 (02/09/2024 - 06/09/2024)
 * Python: Clase 03 Profundizando con Sistemas Numéricos y String-> Parte 2
 * JavaScript: Clase 03 E-commerce Básico Parte 03
