@@ -19,5 +19,5 @@
 ## Semana 4 (02/09/2024 - 06/09/2024)
 * Python: Profundizando con Sistemas Numéricos y String Parte 2
 * JavaScript:  E-commerce Básico Parte 03
-* Java:  plicación de Sistema Estudiantes con Spring Boot Parte 3
+* Java:  aplicación de Sistema Estudiantes con Spring Boot Parte 3
 * Node: Profundizamos la teoría en Node
