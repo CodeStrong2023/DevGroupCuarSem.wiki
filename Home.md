@@ -22,6 +22,6 @@
 * Java:  aplicación de Sistema Estudiantes con Spring Boot Parte 3
 * Node: Profundizamos la teoría en Node
 
-##Semana 05  (09/09/2024 ‐‐ 13/09/2024)
+# ## Semana 05 (09/09/2024 ‐‐ 13/09/2024)
 *Clase 04 Python en Entorno Profesional -> Parte 3
 *JavaScript: Clase 04 E-commerce Básico Parte 04.
