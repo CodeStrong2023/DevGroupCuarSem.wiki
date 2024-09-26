@@ -25,3 +25,9 @@
 ## Semana 05 (09/09/2024 ‐‐ 13/09/2024)
 * Python: Clase 04 Python en Entorno Profesional -> Parte 3
 * JavaScript: Clase 04 E-commerce Básico Parte 04.
+
+## Semana 06 (16/09/2024 ‐‐ 20/09/2024)
+*  Python: Clase 05 Python en Entorno Profesional -> Parte 4 / Clase 05 Profundizando en String
+*  JavaScript: Clase 05 Proyecto con stack pern por Daniel Guerrero -> Parte 1
+*  Java: Clase 06 Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 01
+*  Node: Clase 06 Variables de Entorno
