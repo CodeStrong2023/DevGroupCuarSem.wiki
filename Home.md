@@ -28,6 +28,12 @@
 
 ## Semana 06 (16/09/2024 ‐‐ 20/09/2024)
 *  Python: Clase 05 Python en Entorno Profesional -> Parte 4 / Clase 05 Profundizando en String
-*  JavaScript: Clase 05 Proyecto con stack pern por Daniel Guerrero -> Parte 1
+*  JavaScript: Clase 05 Proyecto con stack PERN por Daniel Guerrero -> Parte 1
 *  Java: Clase 06 Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 01
 *  Node: Clase 06 Variables de Entorno
+
+
+## Semana 07 (23/09/2024 ‐‐ 27/09/2024)
+*  Python: Clase 06 - Profundizando en String y Ánalisis de proyecto
+*  JavaScript: Clase 06 - Proyecto con stack PERN por Daniel Guerrero -> Parte 2
+*  Java: Clase 07 - Proyecto tienda de libros con SpringBoot y Swing -> Parte 2
