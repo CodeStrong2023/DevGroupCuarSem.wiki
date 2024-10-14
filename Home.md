@@ -37,3 +37,10 @@
 *  Python: Clase 06 - Profundizando en String y Ánalisis de proyecto
 *  JavaScript: Clase 06 - Proyecto con stack PERN por Daniel Guerrero -> Parte 2
 *  Java: Clase 07 - Proyecto tienda de libros con SpringBoot y Swing -> Parte 2
+
+
+## Semana 08 (30/09/2024 ‐‐ 04/10/2024)
+*  Python: Clase 07 Proyecto nuevo Parte 1
+*  JavaScript: Clase 07 Proyecto con stack pern por Daniel Guerrero -> Parte 3
+*  Java: Clase 08 Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 03
+*  Node: Clase 08 callbacks -> Cómo gestionar algo asíncrono
