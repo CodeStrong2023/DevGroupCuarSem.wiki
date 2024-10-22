@@ -44,3 +44,10 @@
 *  JavaScript: Clase 07 Proyecto con stack pern por Daniel Guerrero -> Parte 3
 *  Java: Clase 08 Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 03
 *  Node: Clase 08 callbacks -> Cómo gestionar algo asíncrono
+
+
+## Semana 09 (07/10/2024 ‐‐ 11/10/2024)
+*  Python: Clase 08 Proyecto nuevo Parte 2
+*  JavaScript: Clase 08 Proyecto con stack pern por Daniel Guerrero -> Parte 4
+*  Java: Clase 09 Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 04
+*  Node: Clase 09 Callback Hell -> factorizar o sufrir
