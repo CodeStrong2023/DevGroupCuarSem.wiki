@@ -53,7 +53,7 @@
 *  Node: Clase 09 Callback Hell -> factorizar o sufrir
 
 
-## Semana 09 (14/10/2024 ‐‐ 18/10/2024)
+## Semana 10 (14/10/2024 ‐‐ 18/10/2024)
 *  Python: Clase 09 Proyecto nuevo Parte 3 (Tutor Dario Carrizo)
 *  JavaScript: Clase 09 Proyecto con stack pern por Daniel Guerrero -> Parte 5
 *  Java: Clase 10 Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 05 
