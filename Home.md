@@ -40,14 +40,22 @@
 
 
 ## Semana 08 (30/09/2024 ‐‐ 04/10/2024)
-*  Python: Clase 07 Proyecto nuevo Parte 1
+*  Python: Clase 07 Proyecto nuevo Parte 1 (Tutor Dario Carrizo)
 *  JavaScript: Clase 07 Proyecto con stack pern por Daniel Guerrero -> Parte 3
 *  Java: Clase 08 Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 03
 *  Node: Clase 08 callbacks -> Cómo gestionar algo asíncrono
 
 
 ## Semana 09 (07/10/2024 ‐‐ 11/10/2024)
-*  Python: Clase 08 Proyecto nuevo Parte 2
+*  Python: Clase 08 Proyecto nuevo Parte 2 (Tutor Dario Carrizo)
 *  JavaScript: Clase 08 Proyecto con stack pern por Daniel Guerrero -> Parte 4
 *  Java: Clase 09 Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 04
 *  Node: Clase 09 Callback Hell -> factorizar o sufrir
+
+
+## Semana 09 (14/10/2024 ‐‐ 18/10/2024)
+*  Python: Clase 09 Proyecto nuevo Parte 3 (Tutor Dario Carrizo)
+*  JavaScript: Clase 09 Proyecto con stack pern por Daniel Guerrero -> Parte 5
+*  Java: Clase 10 Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 05 
+*  Node: Clase 10 Promises -> resolve reject
+*  BD: CLASE 8 y 9 Sass 
