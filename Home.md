@@ -59,3 +59,10 @@
 *  Java: Clase 10 Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 05 
 *  Node: Clase 10 Promises -> resolve reject
 *  BD: CLASE 8 y 9 Sass 
+
+## Semana 11 (21/10/2024 ‐‐ 25/10/2024)
+*  Python: Clase 10 en Entorno Profesional -> Parte 5
+*  JavaScript: Clase 10 Proyecto con stack pern por Daniel Guerrero -> Parte 6
+*  Java: Clase 11 Proyecto Matías Carballo Parte 1
+*  Node: Clase 11 async await
+*  BD: Clase 10 Poo Y Sass
