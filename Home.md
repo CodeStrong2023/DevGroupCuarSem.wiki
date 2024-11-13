@@ -66,3 +66,10 @@
 *  Java: Clase 11 Proyecto Matías Carballo Parte 1
 *  Node: Clase 11 async await
 *  BD: Clase 10 Poo Y Sass
+
+## Semana 12 (28/10/2024 ‐‐ 01/11/2024)
+* Python: Clase 11 en Entorno Profesional -> Parte 6
+*  JavaScript: Clase 11 Proyecto con stack pern por Daniel Guerrero -> Parte 7
+*  Java: Clase 12 Proyecto Matías Carballo Parte 2
+*  Node: Clase 12 Módulos -> global
+*  BD: Clase 11
