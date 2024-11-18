@@ -73,3 +73,7 @@
 *  Java: Clase 12 Proyecto Matías Carballo Parte 2
 *  Node: Clase 12 Módulos -> global
 *  BD: Clase 11
+
+## [Semana 13 - (4/11 - 11/11)
+* Python: Clase 12 Python en Entorno Profesional -> Parte 7
+* Node: Clase 13 Módulos -> File System
